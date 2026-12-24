@@ -1,21 +1,19 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "symbols": [
-    "AEGISLOG",
-    "ASKAUTOLTD",
+    "BBOX",
     "BOSCHLTD",
     "CGCL",
-    "CPPLUS",
-    "IIFL",
-    "IREDA",
-    "JBMA",
-    "JSWHL",
-    "LLOYDSME",
-    "LUMAXTECH",
-    "MAHABANK",
-    "MANAPPURAM",
-    "NEULANDLAB",
+    "ENCUBE",
+    "FINEORG",
+    "GMDCLTD",
+    "KIOCL",
+    "LALITHAA",
+    "LICHSGFIN",
+    "PFOCUS",
+    "PRISMOYO",
     "SJVN",
-    "VIYASH"
+    "VINATIORGA",
+    "YESBANK"
   ]
 }
